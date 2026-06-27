@@ -1,0 +1,11 @@
+-----------------------------
+Username: Sandeep
+Phone: 7981951705
+Address: greater noida
+Email: ss@gmail.com
+-----------------------------
+
+----- ORDER DETAILS -----
+Total Amount: Rs.935.80
+Pizza x4
+------------------------
